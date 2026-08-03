@@ -20,7 +20,7 @@
         <th>No</th>
         <th>Nama</th>
         <th>Kelas</th>
-        <th>Aksi</th>
+        <th>edit</th>
     </tr>
 
     @foreach($siswas as $siswa)
